@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "verifyfirst",
+      "front_man": "verifyfirst_assistant",
+      "aliases": [
+        "verifyfirst",
+        "verifyfirst_assistant"
+      ],
+      "url": "verifyfirst"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
